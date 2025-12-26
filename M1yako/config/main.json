@@ -1,0 +1,39 @@
+{
+  "m1yako_core": {
+    "name": "M1yako",
+    "version": "1.0.0",
+    "description": "Advanced AI with memory and interface capabilities",
+    "author": "M1yako Development Team",
+    "license": "MIT"
+  },
+  "neural_network": {
+    "architecture": "transformer-based",
+    "framework": "pytorch",
+    "model_size": "large",
+    "tokenizer": "sentencepiece"
+  },
+  "memory_system": {
+    "short_term": {
+      "capacity": 1000,
+      "retention_time": 3600
+    },
+    "long_term": {
+      "capacity": 100000,
+      "retention_time": 0
+    }
+  },
+  "interfaces": {
+    "live_streaming": {
+      "enabled": true,
+      "platforms": ["twitch", "youtube", "bilibili"]
+    },
+    "game_integration": {
+      "enabled": true,
+      "engines": ["unity", "unreal", "custom"]
+    },
+    "text_chat": {
+      "enabled": true,
+      "platforms": ["discord", "telegram", "custom"]
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "content_filters": {
+    "enabled": true,
+    "profanity_filter": {
+      "enabled": true,
+      "filter_level": "moderate"
+    },
+    "safety_filter": {
+      "enabled": true,
+      "block_harmful_content": true
+    },
+    "context_filter": {
+      "enabled": true,
+      "max_context_length": 4096
+    }
+  },
+  "response_filters": {
+    "enabled": true,
+    "max_response_length": 512,
+    "tone_control": {
+      "enabled": true,
+      "default_tone": "friendly"
+    }
+  }
+}
