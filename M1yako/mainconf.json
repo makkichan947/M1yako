@@ -1,0 +1,30 @@
+{
+  "system": {
+    "name": "M1yako",
+    "version": "1.0.0",
+    "description": "Advanced AI system with memory and interface capabilities"
+  },
+  "paths": {
+    "config": "./config",
+    "memory": "./memory",
+    "source": "./source"
+  },
+  "modules": {
+    "core": {
+      "enabled": true,
+      "path": "./source/master/core"
+    },
+    "memory": {
+      "enabled": true,
+      "path": "./source/master/memory"
+    },
+    "interface": {
+      "enabled": true,
+      "path": "./source/master/interface"
+    },
+    "suite": {
+      "enabled": true,
+      "path": "./source/master/suite"
+    }
+  }
+}
