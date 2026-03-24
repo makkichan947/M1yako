@@ -1,7 +1,7 @@
 # M1yako Architecture Documentation
 
 ## Overview
-M1yako is an advanced AI system designed with a modular architecture that separates functionality into three main components: Core AI, Suite (filters and tools), and Interfaces (live streaming, gaming, etc.). This architecture is inspired by Neuro-Sama, an AI VTuber system, with a focus on creating a robust, extensible AI system.
+M1yako is an advanced AI system designed with a modular architecture that separates functionality into three main components: Core AI, Suite (filters and tools), and Chat Interface. This architecture is inspired by Neuro-Sama, an AI VTuber system, with a focus on creating a robust, extensible AI system.
 
 ## Three Main Components
 
@@ -21,13 +21,12 @@ The filtering and tool suite that manages content and interaction quality:
 - **Context Filter**: Manages conversation context length and relevance
 - **Tone Control**: Adjusts response tone and style based on context
 
-### 3. M1yako Interfaces (接口)
-The interface system that connects to various platforms and applications:
+### 3. M1yako Chat Interface (接口)
+The interface system now focuses on text-chat interactions:
 
-- **Live Streaming**: Integration with platforms like Twitch, YouTube, Bilibili
-- **Game Integration**: Connection to game engines (Unity, Unreal, custom)
-- **Text Chat**: Support for Discord, Telegram, and other chat platforms
-- **Extensible Architecture**: Easy addition of new interface types
+- **Chat-only**: Support for local/Discord/Telegram-style text chat
+- **Unified Routing**: Standardized input/output message contract
+- **Extensible**: Easy replacement with production chat SDK implementations
 
 ## Key Systems
 
@@ -93,10 +92,8 @@ The interface system that connects to various platforms and applications:
 
 ### Interface System Implementation
 - **BaseInterface**: Abstract base class for all interfaces
-- **TwitchInterface**: Live streaming platform integration
-- **DiscordInterface**: Text chat platform integration
-- **GameInterface**: Game engine integration
-- **InterfaceManager**: Central interface management
+- **ChatInterface**: Generic text chat interface integration
+- **InterfaceManager**: Central chat interface management
 
 ### Filter Suite Implementation
 - **BaseFilter**: Abstract base class for all filters
