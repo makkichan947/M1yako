@@ -1,6 +1,6 @@
 # M1yako AI System
 
-An advanced AI system with memory, filtering, and interface capabilities, inspired by Neuro-Sama architecture.
+A chat-focused AI system with memory, filtering, and LLM inference capabilities, inspired by modular AI architecture.
 
 ## Architecture Overview
 
@@ -17,11 +17,10 @@ M1yako is designed with a modular architecture consisting of three main parts:
 - Response control and tone management
 - Modular filter system for extensibility
 
-### 3. M1yako Interfaces (Live Streaming, Gaming, etc.)
-- Live streaming integration (Twitch, YouTube, Bilibili)
-- Game engine integration (Unity, Unreal, custom)
-- Text chat platforms (Discord, Telegram)
-- Extensible interface architecture
+### 3. M1yako Interface (Chat-only)
+- Text chat interface (local/Discord/Telegram-style)
+- Unified message routing and response dispatch
+- Easy replacement with real chat SDK integrations
 
 ## Key Features
 
@@ -81,7 +80,7 @@ pip install -r requirements.txt
 
 3. Run the main system:
 ```bash
-python -m source.master.m1yako_core
+python test_m1yako.py
 ```
 
 ## Configuration

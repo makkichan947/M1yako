@@ -1,8 +1,8 @@
 {
   "m1yako_core": {
     "name": "M1yako",
-    "version": "1.0.0",
-    "description": "Advanced AI with memory and interface capabilities",
+    "version": "1.1.0",
+    "description": "Chat-only AI assistant with memory, filtering and LLM inference",
     "author": "M1yako Development Team",
     "license": "MIT"
   },
@@ -11,6 +11,16 @@
     "framework": "pytorch",
     "model_size": "large",
     "tokenizer": "sentencepiece"
+  },
+  "llm": {
+    "provider": "openai_compatible",
+    "base_url": "https://api.openai.com/v1",
+    "model": "gpt-4o-mini",
+    "api_key_env": "OPENAI_API_KEY",
+    "temperature": 0.7,
+    "max_tokens": 256,
+    "timeout": 60,
+    "system_prompt": "你是 M1yako，一个友好、安全、简洁且有帮助的中文聊天助手。"
   },
   "memory_system": {
     "short_term": {
@@ -23,17 +33,33 @@
     }
   },
   "interfaces": {
-    "live_streaming": {
+    "chat": {
       "enabled": true,
-      "platforms": ["twitch", "youtube", "bilibili"]
-    },
-    "game_integration": {
-      "enabled": true,
-      "engines": ["unity", "unreal", "custom"]
-    },
-    "text_chat": {
-      "enabled": true,
-      "platforms": ["discord", "telegram", "custom"]
+      "platform": "local",
+      "channel": "general"
     }
+  },
+  "content_filters": {
+    "profanity_filter": {
+      "enabled": true,
+      "filter_level": "moderate"
+    },
+    "safety_filter": {
+      "enabled": true,
+      "block_harmful_content": true
+    },
+    "context_filter": {
+      "enabled": true,
+      "max_context_length": 4096
+    }
+  },
+  "response_filters": {
+    "tone_control": {
+      "enabled": true,
+      "default_tone": "friendly"
+    }
+  },
+  "performance": {
+    "max_threads": 8
   }
 }
